@@ -14,6 +14,8 @@ fable_num = {1, 2, 3, 4, 5}
 
 fabled = dict(zip(fables, fable_num))
 
+print(f"\nAll fables with chapters: {fabled}")
+
 fabinput = int(input("\nPlease enter number: "))
 
 fable_chap = False

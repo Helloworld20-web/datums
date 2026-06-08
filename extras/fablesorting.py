@@ -22,7 +22,6 @@ for numed, fable in zip(fable_num, fables):
     if fabinput == numed:
         print(f"You selected: {fable}")
         fable_chap = True
-        break
 
-if not fable_chap:
+if fable_chap == False:
     print("No fables here :(")
